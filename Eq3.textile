@@ -68,3 +68,27 @@ E-mail o teléfonos de soporte técnico.
 
 
 ***
+***
+
+
+
+                                          **BACK END**
+***
+Para el Back end del proyecto se usó el Framework Spring combinado con MySQL , como introducción Spring es un framework del lenguaje de programacion java, y un framework en programación es el resultado de la evolución de la ingeniería del software, estos son creados por programadores para programadores, con la finalidad de estandarizar el trabajo, resolver, agilizar y manejar los problemas y complejidades que van apareciendo en el mundo de la programación, a medida las exigencias van creciendo. Creando así, en la comunidad de desarrolladores, un abanico de posibilidades para una creación cada vez más evolucionada de aplicaciones.
+
+Spring nos permite desarrollar aplicaciones de manera más rápida, eficaz y corta, saltándonos tareas repetitivas y ahorrándonos lineas de código.
+
+Spring framework es muy extenso y crece día a día para ayudar al desarrollo de aplicaciones web.
+
+Se usó un modelo vista controlador
+
+
+!https://user-images.githubusercontent.com/36236045/48984620-8a09ff00-f0c3-11e8-9d16-6c87f60f4e7b.png(Controlador)!
+
+
+!https://user-images.githubusercontent.com/36236045/48984641-e53bf180-f0c3-11e8-8387-9c738825caed.png(Modelo para Consultas)!
+
+!https://user-images.githubusercontent.com/36236045/48984646-08ff3780-f0c4-11e8-984a-47d19c464dc8.png!
+
+
+
