@@ -99,7 +99,7 @@ Fracciones del Código del controlador de Consultas.Java
 Para el Front end se usó Vue.JS y Bulma, Vue.js es uno de los frameworks que está creciendo exponencialmente en el mundo de la programación frontend.
 Vue.js es un framework progresivo para construir interfaces de usuario. Es una alternativa a frameworks como Angular o React, y está siendo extremadamente popular en china, país de nacimiento de su creador Evan You, que trabajó para Google y para Meteor.
 
-¿Cuando usar Vue.js?
+**¿Cuando usar Vue.js?**
 
 Vue puede ser usado para construir diferentes tipos de aplicaciones. Es una herramienta muy util debido a su compatibilidad con otras librerías Javascript y la capacidad de añadir mas lógica compleja a aplicaciones existentes. Principalmente, Vue es una herramienta para construir Single Page Apps, pero el ecosistema permite construir aplicaciones móviles nativas con soluciones basadas en Vue como Weex, en este caso nosotros usamos Vue.JS para el desarrollo de LIBRE.
 
@@ -111,5 +111,14 @@ En Bulma no existe ningún archivo JavaScript, así que se puede usar tranquilam
 
 Uso de Vue.JS para la pantalla de Iniciar Sesión
 
-https://user-images.githubusercontent.com/36236045/48984806-36e57b80-f0c6-11e8-8611-0051f0c1a0f5.png
+!https://user-images.githubusercontent.com/36236045/48984806-36e57b80-f0c6-11e8-8611-0051f0c1a0f5.png!
 
+***
+
+
+
+                                          **Presentación Final**
+El miércoles 28 de Noviembre se llevará a cabo una presentación final en la que se explicará el funcionamiento de LIBRE, dicha presentación será en la Facultad de Telemática de la Universidad de Colima a las 11am.
+!https://user-images.githubusercontent.com/36236045/48984844-b96e3b00-f0c6-11e8-9b8b-cda39c4cee8d.png!
+
+***
