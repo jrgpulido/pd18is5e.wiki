@@ -82,13 +82,34 @@ Spring framework es muy extenso y crece día a día para ayudar al desarrollo de
 
 Se usó un modelo vista controlador
 
-
+Fracción de Código de un Controlador del Proyecto:
 !https://user-images.githubusercontent.com/36236045/48984620-8a09ff00-f0c3-11e8-9d16-6c87f60f4e7b.png(Controlador)!
 
-
+Fracciones del Código del controlador de Consultas.Java
 !https://user-images.githubusercontent.com/36236045/48984641-e53bf180-f0c3-11e8-8387-9c738825caed.png(Modelo para Consultas)!
 
 !https://user-images.githubusercontent.com/36236045/48984646-08ff3780-f0c4-11e8-984a-47d19c464dc8.png!
 
+***
 
+
+
+                                          **FRONT END**
+***
+Para el Front end se usó Vue.JS y Bulma, Vue.js es uno de los frameworks que está creciendo exponencialmente en el mundo de la programación frontend.
+Vue.js es un framework progresivo para construir interfaces de usuario. Es una alternativa a frameworks como Angular o React, y está siendo extremadamente popular en china, país de nacimiento de su creador Evan You, que trabajó para Google y para Meteor.
+
+¿Cuando usar Vue.js?
+
+Vue puede ser usado para construir diferentes tipos de aplicaciones. Es una herramienta muy util debido a su compatibilidad con otras librerías Javascript y la capacidad de añadir mas lógica compleja a aplicaciones existentes. Principalmente, Vue es una herramienta para construir Single Page Apps, pero el ecosistema permite construir aplicaciones móviles nativas con soluciones basadas en Vue como Weex, en este caso nosotros usamos Vue.JS para el desarrollo de LIBRE.
+
+Bulma es un framework basado en Flexbox, en el que sólo se necesita un archivo CSS para comenzar a utilizarlo en tus proyectos o puedes optar por la versión en la que descargas los archivos Sass y modificar las variables a tu gusto.
+
+En Bulma no existe ningún archivo JavaScript, así que se puede usar tranquilamente sin necesidad de ninguna librería o plugin extra.
+
+!(https://user-images.githubusercontent.com/36236045/48984791-030a5600-f0c6-11e8-8bf4-8c3a02126b5d.png!
+
+Uso de Vue.JS para la pantalla de Iniciar Sesión
+
+https://user-images.githubusercontent.com/36236045/48984806-36e57b80-f0c6-11e8-8611-0051f0c1a0f5.png
 
