@@ -31,4 +31,6 @@ La plataforma eliminará la necesidad de fichas físicas para consultas, debido 
 * * Navegación por contenidos con opciones de búsqueda, filtrado y ordenación
 * * Acceso a los recursos: visualización y descarga. Exportación de metadatos (formato BibTex, etc)
 ## LO QUE FALTÓ
-### 
+### A
+### B
+### C
