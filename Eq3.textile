@@ -122,3 +122,10 @@ El miércoles 28 de Noviembre se llevará a cabo una presentación final en la q
 !https://user-images.githubusercontent.com/36236045/48984844-b96e3b00-f0c6-11e8-9b8b-cda39c4cee8d.png!
 
 ***
+**Qué Faltó**
+Debido a tiempo recortado faltó pulir interfaces de usuario como un desarrollo de pruebas o búsqueda de errores en el software, nos hubiese gustado traer un prototipo estéticamente más bello. 
+***
+
+
+
+                                         
