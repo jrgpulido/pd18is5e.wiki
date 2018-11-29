@@ -31,6 +31,10 @@ La plataforma eliminará la necesidad de fichas físicas para consultas, debido 
 * * Navegación por contenidos con opciones de búsqueda, filtrado y ordenación
 * * Acceso a los recursos: visualización y descarga. Exportación de metadatos (formato BibTex, etc)
 ## LO QUE FALTÓ
-### A
-### B
-### C
+### FRONT_END
+En los últimos días del desarrollo del proyecto se hizo evidente que no podíamos terminar las validaciones en cada interfaz, por lo que decidimos terminar con algunos errores a la hora de pedir datos a los usuarios en las interfaces. 
+### BACK_END
+De la misma forma pudimos darnos cuenta de mútiples errores de diseño que afectaban la fluidez con la que interactúa el usuario con el sistema, pero desafortunadamente el tiempo no nos permitió entrar en la fase de rediseño a tiempo para lograr corregir los múltiples errores, mismos que se hicieron evidentes a la hora de probar el software con usuarios reales, y su retroalimentación.
+## CLOUD COMP
+### CLOUD PLATFORM
+Para hacer deploy de la aplicación web utilizamos Heroku, debido a su compatibilidad con los lenguajes que estábamos utilizando y disponibilidad, debido que los usuarios registrados gratis tienen acceso a funciones limitadas, sin embargo éstas fueron más que suficientes para usuarios como nosotros.
