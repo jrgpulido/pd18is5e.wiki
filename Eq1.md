@@ -18,4 +18,6 @@ Se presento un diseño final del diagrama entidad-relación representando los at
 ## Programación distribuida
 Se crearon las clases respectivas para cada entidad y asignación indicadas en el diagrama entidad-relación realizado en bases de datos utilizando el lenguaje de programación Java
 
+## Pendiente
 
+## Cloud comp
